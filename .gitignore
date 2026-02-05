@@ -1,0 +1,4 @@
+obj
+*.o
+*sw[a-z]
+csv_tool
